@@ -150,7 +150,7 @@ ioctl(3, 0x4048462e, 0x7ea2d290{
 ```
 
 ### Reading from Wacom Digitizer, Touch Screen and the physical buttons
-The device features an ARM SoC from the i.MX6 family by Freescale (--> NXP --> Qualcomm) alongside a Parade TrueTouch Gen5 multitouch screen. The EPaper Display seems to be referred to as `es103cs1`. The firmware for this display can be found at `kernel-mxc-epdc-fb-reference/epdc_ES103CS1.fw`. Keep in mind that firmware for EInk displays are not code but simply an array of `waveforms`.
+The device features an ARM SoC from the i.MX6 family by Freescale (--> NXP --> Qualcomm) alongside a Parade TrueTouch Gen5 multitouch screen. The EPaper Display seems to be referred to as `es103cs1`. The firmware for this display can be found at `kernel-mxc-epdc-fb-reference/epdc_ES103CS1.fw`. Keep in mind that firmware for EInk displays are not code but simply an array of `waveform`s.
 
 More information on the EPDC hardware can be found at [EPD Controller](https://wiki.mobileread.com/wiki/EPD_controller).
 
@@ -209,8 +209,10 @@ H: Handlers=kbd event2
 B: PROP=0
 B: EV=3
 B: KEY=8000 100640 0 0 0
+```
 
 #### /dev/input/event0 (Wacom I2C Digitizer)
+```bash
 remarkable: ~/ ls -latr /dev/input/
 lrwxrwxrwx    1 root     root             6 Feb 23 05:52 touchscreen0 -> event0
 crw-rw----    1 root     input      13,  32 Feb 23 05:52 mouse0
