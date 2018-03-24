@@ -6,8 +6,10 @@ AR = arm-linux-gnueabihf-ar
 ```
 The toolchain that would be acquired from either of these sources would be able to cross-compile for the Remarkable Tablet:
 ```
-AUR:         https://aur.archlinux.org/packages/arm-linux-gnueabihf-gcc/
-Remarkable:  https://remarkable.engineering/deploy/sdk/poky-glibc-x86_64-meta-toolchain-qt5-cortexa9hf-neon-toolchain-2.1.3.sh
+AUR:
+  https://aur.archlinux.org/packages/arm-linux-gnueabihf-gcc/
+Remarkable:
+  https://remarkable.engineering/deploy/sdk/poky-glibc-x86_64-meta-toolchain-qt5-cortexa9hf-neon-toolchain-2.1.3.sh
 ```
 
 Once that's set up, initialize the libfreetype (only needed for the C implementation) submodule with `git submodule init && git submodule update`.
