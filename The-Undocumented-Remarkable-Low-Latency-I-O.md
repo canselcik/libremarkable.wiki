@@ -210,6 +210,7 @@ B: PROP=0
 B: EV=3
 B: KEY=8000 100640 0 0 0
 
+#### /dev/input/event0 (Wacom I2C Digitizer)
 remarkable: ~/ ls -latr /dev/input/
 lrwxrwxrwx    1 root     root             6 Feb 23 05:52 touchscreen0 -> event0
 crw-rw----    1 root     input      13,  32 Feb 23 05:52 mouse0
@@ -221,12 +222,10 @@ drwxr-xr-x    3 root     root           180 Feb 23 05:52 .
 crw-rw----    1 root     input      13,  63 Feb 23 05:52 mice
 drwxr-xr-x    8 root     root          3460 Feb 23 09:30 ..
 ```
-The firmware blob is available for this device however it isn't included in this repo since it is rather standard. Events from the digitizer can be seen by reading from these devices. Using the `evtest` like shown below:
-
-#### /dev/input/event0 (Wacom I2C Digitizer)
 - Only for input via the pen
 - With and without contact
 - Pressure sensitive, tilt-capable
+The firmware blob is available for this device however it isn't included in this repo since it is rather standard. Events from the digitizer can be seen by reading from these devices. Using the `evtest` like shown below:
 ```
       i2c@021a4000 {
         #address-cells = <0x1>;
