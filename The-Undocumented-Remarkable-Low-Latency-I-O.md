@@ -150,7 +150,10 @@ ioctl(3, 0x4048462e, 0x7ea2d290{
 ```
 
 ### Reading from Wacom Digitizer, Touch Screen and the physical buttons
-The device features an ARM SoC from the i.MX6 family by Freescale (--> NXP --> Qualcomm) alongside a Parade TrueTouch Gen5 multitouch screen. The EPaper Display seems to be referred to as `es103cs1`. The firmware for this display can be found at `kernel-mxc-epdc-fb-reference/epdc_ES103CS1.fw`.
+The device features an ARM SoC from the i.MX6 family by Freescale (--> NXP --> Qualcomm) alongside a Parade TrueTouch Gen5 multitouch screen. The EPaper Display seems to be referred to as `es103cs1`. The firmware for this display can be found at `kernel-mxc-epdc-fb-reference/epdc_ES103CS1.fw`. Keep in mind that firmware for EInk displays are not code but simply an array of `waveforms`.
+
+More information on the EPDC hardware can be found at [EPD Controller](https://wiki.mobileread.com/wiki/EPD_controller).
+
 ```
       epdc@020f4000 {
         compatible = "fsl,imx6sl-epdc", "fsl,imx6dl-epdc";
