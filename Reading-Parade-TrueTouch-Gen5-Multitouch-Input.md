@@ -1,4 +1,4 @@
-The device features a Parade TrueTouch Gen5 Multitouch screen (cyttsp5_mt).
+The device features a Parade TrueTouch Gen5 Multitouch screen (cyttsp5_mt) accessible at `/dev/input/event1`.
 The firmware for the MT controller can be found at `reference-material/cyttsp5_fw_pid00.bin`.
 
 ```
