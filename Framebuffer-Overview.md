@@ -1,5 +1,4 @@
-### Framebuffer Overview
-Current framebuffer can be dumped with:
+Current framebuffer can be dumped into a PNG with:
 ```bash
 ssh root@10.11.99.1 "cat /dev/fb0" | convert -depth 16 -size 1408x1872+0 gray:- png:/tmp/frame;
 ```
