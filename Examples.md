@@ -1,3 +1,5 @@
+For the Rust examples you can use `RUST_LOG` environment variable to set the debug level. By default you will see no logs. Setting `RUST_LOG=info` is reasonable. `debug` will show you the unknown/to-be-implemented events received from input devices.
+
 ### Partial Redraw Proof of Concept (poc)
 Contains the proof of concept for directly interacting with the eInk display driver to perform partial updates.
 
