@@ -46,7 +46,7 @@ ioctl(3, 0x4048462e, 0x7ea2d290{
 }) == 0
 ```
 
-The `xochitl` program is statically linked with the `QsgEpaperPlugin` which can be found in this repository with the filename `libqsgepaper.a`. These implementations contained withing that library, however, are not used in the PoC as they are not yet fully explored and entirely undocumented. What is used instead is skipping what `libqsgepaper` can achieve with its undocumented portions listed at `xochitl-reference/libqsgepaper.md` and instead gaining lower level access to the hardware.
+The `xochitl` program is statically linked with the `QsgEpaperPlugin` which can be found in this repository with the filename `libqsgepaper.a`. These implementations contained within that library, however, are not used in the PoC as they are not yet fully explored and entirely undocumented. What is used instead is skipping what `libqsgepaper` can achieve with its undocumented portions listed at `xochitl-reference/libqsgepaper.md` and instead gaining lower level access to the hardware.
 
 However, looking at the function signatures and the analysis so far, it looks like the PoC actually has gotten them right (`EPFrameBuffer::WaveformMode, EPFrameBuffer::UpdateMode` in `EPFramebuffer::sendUpdate`, returning a `uint32_t refresh_marker` that is referred to as an `updateCounter` in `epframebuffer.o`). The list of prototypes can be found at the end of this page.
 
