@@ -28,11 +28,10 @@ The pixel format for the framebuffer is `rgb565_le` due to the following:
 However, given the nature of the display, it can be thought as `gray16_le`.
 
 This is what it looks like when interpreted as `gray16_le`:
-https://github.com/canselcik/libremarkable/raw/master/reference-material/gray16le.bmp
+![gray16le.bmp](https://github.com/canselcik/libremarkable/raw/master/reference-material/gray16le.bmp)
 
 And as `rgb565_le`:
-https://github.com/canselcik/libremarkable/raw/master/reference-material/rgb565le.bmp
-
+![gray16le.bmp](https://github.com/canselcik/libremarkable/raw/master/reference-material/rgb565le.bmp)
 
 Remarkable Paper Tablet has an undocumented API for partial refreshes on its eInk display, which is what's behind its magic that disappears when custom Qt applications are used to draw on the screen, even using the toolchain provided by Remarkable.
 
