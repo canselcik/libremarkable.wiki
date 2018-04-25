@@ -1,7 +1,7 @@
 Current framebuffer can be dumped into a PNG with:
 ```bash
 ssh root@10.11.99.1 "cat /dev/fb0" | \
-   convert -depth 16 -size 1408x1872+0 gray:- png:/tmp/frame;
+   convert -depth 16 -size 1408x1872+0 gray:- png:/tmp/frame
 ```
 
 Looks like the latest version of ImageMagick has changed the command line parameters for the `gray16_le` pixel format so here is the alternative for the command above using `ffmpeg` instead of `convert`:
