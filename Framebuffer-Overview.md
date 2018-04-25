@@ -1,8 +1,21 @@
 Current framebuffer can be dumped into a PNG with:
 ```bash
-ssh root@10.11.99.1 "cat /dev/fb0" | convert -depth 16 -size 1408x1872+0 gray:- png:/tmp/frame;
+ssh root@10.11.99.1 "cat /dev/fb0" | \
+   convert -depth 16 -size 1408x1872+0 gray:- png:/tmp/frame;
 ```
 
+Looks like the latest version of ImageMagick has changed the command line parameters for the `gray16_le` pixel format so here is the alternative for the command above using `ffmpeg` instead of `convert`:
+```bash
+ssh root@10.11.99.1 "cat /dev/fb0" | \
+  ffmpeg -vcodec rawvideo \ 
+         -f rawvideo \
+         -pix_fmt gray16le \
+         -s 1408,1872 \
+         -i - \
+         -vframes 1 
+         -f image2
+         -vcodec mjpeg /tmp/frame.jpg
+```
 Remarkable Paper Tablet has an undocumented API for partial refreshes on its eInk display, which is what's behind its magic that disappears when custom Qt applications are used to draw on the screen, even using the toolchain provided by Remarkable.
 
 The `xochitl` program opens `/dev/fb0`, which always ends up being the `FD=3`. It then writes to this FD when it wants to update the screen and uses primarily the following `ioctl` call in order to perform its partial updates when the user draws on the device (`0x4048462e` is the `PARTIAL_UPDATE_MAGIC`, and the next argument is a pointer to `mxcfb_update_data`):
