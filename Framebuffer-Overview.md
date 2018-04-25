@@ -31,7 +31,7 @@ This is what it looks like when interpreted as `gray16_le`:
 ![gray16le.bmp](https://github.com/canselcik/libremarkable/raw/master/reference-material/gray16le.bmp)
 
 And as `rgb565_le`:
-![gray16le.bmp](https://github.com/canselcik/libremarkable/raw/master/reference-material/rgb565le.bmp)
+![rgb565le.bmp](https://github.com/canselcik/libremarkable/raw/master/reference-material/rgb565le.bmp)
 
 Remarkable Paper Tablet has an undocumented API for partial refreshes on its eInk display, which is what's behind its magic that disappears when custom Qt applications are used to draw on the screen, even using the toolchain provided by Remarkable.
 
