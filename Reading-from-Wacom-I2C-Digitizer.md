@@ -1,4 +1,4 @@
-`Wacom I2C Digitizer` events are accessible at `/dev/input/event0`.
+`Wacom I2C Digitizer` events are accessible at `/dev/input/event0`. It is a Wacom W9013 digitizer with the firmware `W9013_0736.fw`.
 ```bash
 remarkable: ~/ ls -latr /dev/input/
 lrwxrwxrwx    1 root     root             6 Feb 23 05:52 touchscreen0 -> event0
